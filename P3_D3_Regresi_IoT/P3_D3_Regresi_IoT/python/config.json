@@ -1,0 +1,22 @@
+{
+  "dataset_dir": "E:\\IOT 12 A ETS\\gas+sensor+array+under+dynamic+gas+mixtures",
+  "seed": 20262027,
+  "sampling_hz": 100,
+  "window_sec": 10,
+  "step_sec": 5,
+  "gap_windows": 2,
+  "n_folds": 5,
+  "test_ratio": 0.25,
+  "si_clamp_min": 1.0,
+  "ridge_alpha": 10.0,
+  "mlp_hidden1": 24,
+  "mlp_hidden2": 12,
+  "mlp_epochs": 50,
+  "mlp_lr": 0.004,
+  "anggaran_memori": {
+    "maks_bobot_byte": 16384,
+    "maks_penyangga_byte": 4096,
+    "maks_waktu_inferensi_ms": 5.0
+  },
+  "ambang_selisih_kuantisasi_ppm": 15.0
+}
